@@ -19,7 +19,7 @@
   "license": "ISC",
   "dependencies": {
     "bs58": "^5.0.0",
-    "near-api-js": "^0.44.2",
+    "near-api-js": "^0.45.1",
     "near-units": "^0.1.9",
     "prompts": "^2.4.2",
     "sha256": "^0.2.0",
